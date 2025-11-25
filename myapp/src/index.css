@@ -1,0 +1,19 @@
+.myclass {
+  padding: 50px;
+  display: flex;
+  justify-content: space-around;
+  margin: 0 auto;
+}
+.myclass section {
+  padding: 20px;
+  text-align: center;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: aqua;
+  margin: 10px;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;
+}
